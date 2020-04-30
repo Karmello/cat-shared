@@ -1,5 +1,5 @@
 interface IQuestion {
-  _id: string;
+  _id: any;
   no: number;
   text: string;
   answers: Array<{
