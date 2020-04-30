@@ -1,1 +1,6 @@
 export * from "./constants/index";
+
+export { default as ApiUrlPath } from "./enums/ApiUrlPath";
+export { default as Env } from "./enums/Env";
+
+export { default as IQuestion } from "./interfaces/IQuestion";
