@@ -3,9 +3,8 @@ interface IQuestion {
   no: number;
   text: string;
   answers: Array<{
-    _id: string;
     text: string;
-    votes: Array<string>;
+    votes: Array<string> | Array<{ length: number }>;
   }>;
   options: {
     multipleChoice: boolean;
