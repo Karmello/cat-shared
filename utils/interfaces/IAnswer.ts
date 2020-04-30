@@ -1,6 +1,8 @@
+import IVote from "./IVote";
+
 interface IAnswer {
   text: string;
-  votes: { length: number; didVote: boolean } | Array<string>;
+  votes: IVote | Array<string>;
 }
 
 export default IAnswer;
