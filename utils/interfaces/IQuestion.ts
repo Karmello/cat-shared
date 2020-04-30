@@ -1,11 +1,10 @@
+import IAnswer from "./IAnswer";
+
 interface IQuestion {
   _id: any;
   no: number;
   text: string;
-  answers: Array<{
-    text: string;
-    votes: Array<string> | Array<{ length: number }>;
-  }>;
+  answers: Array<IAnswer>;
   options: {
     multipleChoice: boolean;
   };
