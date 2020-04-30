@@ -1,6 +1,6 @@
 interface IAnswer {
   text: string;
-  votes: Array<string> & { length: number; didVote: boolean };
+  votes: { length: number; didVote: boolean } | Array<string>;
 }
 
 export default IAnswer;
