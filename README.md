@@ -15,6 +15,10 @@
         [master]  ssh -i ask-the-world-dev.pem ubuntu@18.156.121.80
         [feature] ssh -i ask-the-world-dev.pem ubuntu@52.59.157.83
 
+- connect to MONGO
+
+        mongo "mongodb+srv://cluster0.wrpq7.mongodb.net/ask-the-world-dev" --username admin
+
 - Step by step EC2 instance preparation
     - install Node from https://github.com/nodesource/distributions
     - use NPM to install Yarn and PM2
