@@ -26,4 +26,4 @@
     - reload system environment with `source /etc/environment`
     - install `codedeploy-agent` with https://github.com/aws/aws-codedeploy-agent/issues/239#issuecomment-622630774
     - create `/home/ubuntu/{app-folder}`
-    - place `key.pem`, `cert.pem` and `ca.pem` in `/home/ubuntu/{app-folder}/ssl`
+    - place `key.pem`, `cert.pem` and `ca.pem` in `/home/ubuntu/ssl`
