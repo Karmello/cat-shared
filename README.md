@@ -13,7 +13,7 @@
 - SSH to AWS EC2 instance
 
         [master]  ssh -i ask-the-world-dev.pem ubuntu@18.194.139.71
-        [feature] ssh -i ask-the-world-dev.pem ubuntu@18.157.180.248
+        [feature] ssh -i ask-the-world-dev.pem ubuntu@18.196.70.139
 
 - connect to MONGO
 
