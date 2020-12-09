@@ -7,9 +7,9 @@
 
 - Api
 
-        [master]  https://ask-the-world-master-1144547669.eu-central-1.elb.amazonaws.com/api
-        [feature] https://ask-the-world-feature-507989894.eu-central-1.elb.amazonaws.com/api
-
+        [master]  https://ask-the-world-api-master-2011553807.eu-central-1.elb.amazonaws.com
+        [feature] https://ask-the-world-api-feature-228670306.eu-central-1.elb.amazonaws.com
+        
 - SSH to AWS EC2 instance
 
         [master]  ssh -i ask-the-world-dev.pem ubuntu@18.194.139.71
