@@ -11,6 +11,8 @@ interface IQuestion {
     maxSelectable: number
   }
   answeredTimes: number
+  watchers: []
+  watched: boolean
 }
 
 export default IQuestion
