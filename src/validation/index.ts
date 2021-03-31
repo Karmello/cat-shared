@@ -1,5 +1,6 @@
 export { default as hasCredentialAllCharsValid } from './hasCredentialAllCharsValid'
-export { default as isDateSameOrBefore } from './isDateSameOrBefore'
+export { default as isDateFormatValid } from './isDateFormatValid'
+export { default as isDateLessOrEqualMax } from './isDateLessOrEqualMax'
 export { default as isEmailValid } from './isEmailValid'
 export { default as isNumberWithinBoundaries } from './isNumberWithinBoundaries'
 export { default as isStringTooLong } from './isStringTooLong'
