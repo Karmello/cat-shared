@@ -1,5 +1,3 @@
-export * from './constants/index'
-
 export { default as ApiUrlPath } from './enums/ApiUrlPath'
 export { default as AppError } from './enums/AppError'
 export { default as Env } from './enums/Env'
@@ -16,3 +14,5 @@ export { default as IFollow } from './interfaces/IFollow'
 export { default as IReport } from './interfaces/IReport'
 export { default as IRequestQuery } from './interfaces/IRequestQuery'
 export { default as IStats } from './interfaces/IStats'
+
+export * from './constants/index'
