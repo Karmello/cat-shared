@@ -20,6 +20,7 @@ enum ApiUrlPath {
   Info = '/info',
   Stats = '/stats',
   GetActivationLink = '/activation-link',
+  GetDeactivationLink = '/deactivation-link',
   ReadLogs = '/logs',
 }
 
