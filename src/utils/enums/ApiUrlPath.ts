@@ -3,6 +3,7 @@ enum ApiUrlPath {
   ReadUser = '/user/read',
   RegisterUser = '/user/register',
   ActivateUser = '/user/activate',
+  DeactivateUser = '/user/deactivate',
   AuthenticateUser = '/user/authenticate',
   UpdateUser = '/user/update',
   UpdateUserPassword = '/user/update/password',
