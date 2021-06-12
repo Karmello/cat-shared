@@ -17,6 +17,7 @@ enum ApiUrlPath {
   ReportQuestion = '/question/report',
   // answer
   CreateAnswer = '/answer/create',
+  UpdateAnswer = '/answer/update',
   // misc
   Info = '/info',
   Stats = '/stats',
