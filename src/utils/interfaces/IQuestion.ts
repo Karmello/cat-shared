@@ -1,6 +1,4 @@
 import IAnswer from './IAnswer'
-import IFollow from './IFollow'
-import IReport from './IReport'
 
 interface IQuestion {
   _id: any
@@ -15,6 +13,10 @@ interface IQuestion {
   answersCollection?: IAnswer[]
   meta?: {
     isFollowedByAuthUser: boolean
+  }
+  ui?: {
+    no: number
+    visible: boolean
   }
 }
 
