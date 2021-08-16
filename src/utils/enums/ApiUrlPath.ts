@@ -18,6 +18,8 @@ enum ApiUrlPath {
   // answer
   CreateAnswer = '/answer/create',
   UpdateAnswer = '/answer/update',
+  // payment
+  CreatePayment = '/payment/create',
   // misc
   Info = '/info',
   Stats = '/stats',
