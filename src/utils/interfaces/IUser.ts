@@ -11,7 +11,6 @@ interface IUser {
   config: {
     registeredAt: number
     confirmed: boolean
-    paid: boolean
   }
 }
 
