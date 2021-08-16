@@ -11,7 +11,9 @@ interface IUser {
   config: {
     registeredAt: number
     confirmed: boolean
-    payment?: object
+    payment?: {
+      details: {}
+    }
   }
 }
 
