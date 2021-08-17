@@ -12,7 +12,13 @@ interface IUser {
     registeredAt: number
     confirmed: boolean
     payment?: {
-      details: {}
+      orderID: string
+      status: string
+      update_time: string
+      amount: {
+        currency_code: string
+        value: string
+      }
     }
   }
 }

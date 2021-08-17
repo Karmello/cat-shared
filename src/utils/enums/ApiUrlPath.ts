@@ -7,6 +7,7 @@ enum ApiUrlPath {
   AuthenticateUser = '/user/authenticate',
   UpdateUser = '/user/update',
   UpdateUserPassword = '/user/update/password',
+  UpdateUserPayment = '/user/update/payment',
   // question
   ReadQuestions = '/questions/read',
   ReadQuestion = '/question/read',
@@ -18,8 +19,6 @@ enum ApiUrlPath {
   // answer
   CreateAnswer = '/answer/create',
   UpdateAnswer = '/answer/update',
-  // payment
-  CreatePayment = '/payment/create',
   // misc
   Info = '/info',
   Stats = '/stats',
