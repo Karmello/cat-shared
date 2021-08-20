@@ -10,10 +10,6 @@ interface IQuestion {
     multipleChoice: boolean
     maxSelectable: number
   }
-  answersCollection?: IAnswer[]
-  meta?: {
-    isFollowedByAuthUser: boolean
-  }
   ui?: {
     no: number
     visible: boolean
