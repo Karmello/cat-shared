@@ -10,8 +10,11 @@ interface IQuestion {
     multipleChoice: boolean
     maxSelectable: number
   }
-  votes?: {
-    [key: number]: number
+  voting?: {
+    all: {
+      [key: number]: number
+    }
+    authUser: number[]
   }
   ui?: {
     no: number
