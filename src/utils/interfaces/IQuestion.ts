@@ -16,6 +16,7 @@ interface IQuestion {
     }
     requestor: number[]
   }
+  isFollowedByRequestor?: boolean
   ui?: {
     no: number
     visible: boolean
