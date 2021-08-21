@@ -14,7 +14,7 @@ interface IQuestion {
     all: {
       [key: number]: number
     }
-    authUser: number[]
+    requestor: number[]
   }
   ui?: {
     no: number
