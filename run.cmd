@@ -1,10 +1,10 @@
 @echo off
 setlocal ENABLEDELAYEDEXPANSION
 
-SET ATW_CERTS_PATH="D:/Dev/gitlab/certs"
-SET ATW_API_PATH="D:/Dev/gitlab/ask-the-world-api"
-SET ATW_FE_PATH="D:/Dev/gitlab/ask-the-world-fe"
-SET ATW_SHARED_PATH="D:/Dev/gitlab/ask-the-world-shared"
+SET ATW_CERTS_PATH="C:/Dev/certs"
+SET ATW_API_PATH="C:/Dev/ask-the-world-api"
+SET ATW_FE_PATH="C:/Dev/ask-the-world-fe"
+SET ATW_SHARED_PATH="C:/Dev/ask-the-world-shared"
 
 if %1 == app (
   cmd /k -new_console:t:"ec2-master":d:%ATW_CERTS_PATH% ssh -i ask-the-world-dev.pem ubuntu@18.194.139.71
