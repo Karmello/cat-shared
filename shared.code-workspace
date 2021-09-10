@@ -1,10 +1,14 @@
 {
   "folders": [
-	{
-		"path": "."
-	},
-	{
-		"path": "src"
-	}
-]
+    {
+      "path": "."
+    },
+    {
+      "path": "src"
+    }
+  ],
+  "settings": {
+    "editor.fontFamily": "Consolas",
+    "editor.fontSize": 17
+  }
 }
