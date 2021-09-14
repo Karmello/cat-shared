@@ -21,7 +21,7 @@ const dict = {
     incorrectMsg: 'is incorrect',
     incorrectCredentialsMsg: 'Niepoprawne dane',
     incorrectPassword: 'Niepoprawne hasło',
-    alreadyTakenMsg: 'is already taken',
+    alreadyTakenMsg: 'jest w użyciu',
     getMinLengthMsg: (min: number) => `must be ${min} character${min !== 1 ? 's' : ''} at min`,
     getMaxLengthMsg: (max: number) => `must be ${max} character${max !== 1 ? 's' : ''} at max`,
   },
