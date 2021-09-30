@@ -1,6 +1,6 @@
 # Ask The World Shared Repo
 
-#### EC2 Environment variables
+#### EC2 environment variables
 
 | Name | Description |
 |------|:------:|
