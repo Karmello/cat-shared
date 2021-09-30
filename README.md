@@ -10,6 +10,5 @@
 | PAYPAL_CLIENT_ID | Paypal account client id |
 | AWS_ACCESS_KEY_ID | Used on client side to authenticate before uploading avatar |
 | AWS_SECRET_ACCESS_KEY | Used on client side to authenticate before uploading avatar |
-| DISABLE_PAYMENT | Feature flag for disabling payment |
 
 - to display - `sudo cat /etc/environment`
