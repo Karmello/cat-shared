@@ -3,7 +3,7 @@
 #### EC2 environment variables
 
 | Name | Description |
-|------|:------:|
+|------|-------------|
 | MONGO_URI | Mongo database connection string |
 | AUTH_SECRET | Authentication token signing secret |
 | EMAIL_PASS | Gmail account password |
