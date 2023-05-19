@@ -6,7 +6,8 @@
     "prettier": "prettier --check source/**/*.{ts,tsx}",
     "lint": "eslint source/**/*.{ts,tsx}",
     "typecheck": "tsc --noEmit",
-    "test": "jest --watch --verbose"
+    "test": "jest --watch --verbose",
+    "test-ci": "jest"
   },
   "repository": {
     "type": "git",
