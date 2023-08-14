@@ -1,29 +1,49 @@
 import Lang from '../utils/enums/Lang'
 
 const dict = {
-  [Lang.EN as string]: {
-    requiredMsg: 'is required',
-    invalidCharMsg: 'contains invalid character(s)',
-    invalidMsg: 'is invalid',
-    incorrectMsg: 'is incorrect',
-    incorrectCredentialsMsg: 'Incorrect credentials',
-    incorrectPassword: 'Incorrect password',
-    alreadyTakenMsg: 'is already taken',
-    noSuchEmail: 'no such email',
-    getMinLengthMsg: (min: number) => `must be ${min} character${min !== 1 ? 's' : ''} at min`,
-    getMaxLengthMsg: (max: number) => `must be ${max} character${max !== 1 ? 's' : ''} at max`,
+  requiredMsg: {
+    [Lang.EN]: 'is required',
+    [Lang.PL]: 'jest polem wymaganym',
   },
-  [Lang.PL as string]: {
-    requiredMsg: 'jest polem wymaganym',
-    invalidCharMsg: 'ma niedozwolone znaki',
-    invalidMsg: 'ma niewłaściwą wartość',
-    incorrectMsg: 'ma niewłaściwą wartość',
-    incorrectCredentialsMsg: 'Niepoprawne dane',
-    incorrectPassword: 'Niepoprawne hasło',
-    alreadyTakenMsg: 'jest w użyciu',
-    noSuchEmail: 'adresu nie ma w bazie',
-    getMinLengthMsg: (min: number) => `minimalna ilość znaków: ${min}`,
-    getMaxLengthMsg: (max: number) => `maksymalna ilość znaków: ${max}`,
+  invalidCharMsg: {
+    [Lang.EN]: 'contains invalid character(s)',
+    [Lang.PL]: 'ma niedozwolone znaki',
+  },
+  invalidMsg: {
+    [Lang.EN]: 'is invalid',
+    [Lang.PL]: 'ma niewłaściwą wartość',
+  },
+  incorrectMsg: {
+    [Lang.EN]: 'is incorrect',
+    [Lang.PL]: 'ma niewłaściwą wartość',
+  },
+  incorrectCredentialsMsg: {
+    [Lang.EN]: 'Incorrect credentials',
+    [Lang.PL]: 'Niepoprawne dane',
+  },
+  incorrectPassword: {
+    [Lang.EN]: 'Incorrect password',
+    [Lang.PL]: 'Niepoprawne hasło',
+  },
+  alreadyTakenMsg: {
+    [Lang.EN]: 'is already taken',
+    [Lang.PL]: 'jest w użyciu',
+  },
+  noSuchEmail: {
+    [Lang.EN]: 'no such email',
+    [Lang.PL]: 'adresu nie ma w bazie',
+  },
+  getMinLengthMsg: (min: number) => {
+    return {
+      [Lang.EN]: `must be ${min} character${min !== 1 ? 's' : ''} at min`,
+      [Lang.PL]: `minimalna ilość znaków: ${min}`,
+    }
+  },
+  getMaxLengthMsg: (max: number) => {
+    return {
+      [Lang.EN]: `must be ${max} character${max !== 1 ? 's' : ''} at max`,
+      [Lang.PL]: `maksymalna ilość znaków: ${max}`,
+    }
   },
 }
 
