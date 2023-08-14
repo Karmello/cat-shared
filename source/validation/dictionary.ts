@@ -1,7 +1,5 @@
 import Lang from '../utils/enums/Lang'
 
-const APP_LANG = process.env.APP_LANG || Lang.PL
-
 const dict = {
   [Lang.EN as string]: {
     requiredMsg: 'is required',
@@ -29,4 +27,4 @@ const dict = {
   },
 }
 
-export default dict[APP_LANG]
+export default dict
