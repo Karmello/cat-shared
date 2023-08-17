@@ -3,8 +3,8 @@ import AppMsgType from '../enums/AppMsgType'
 
 type AppMsg = {
   code?: AppMsgCode
-  type: AppMsgType
   text?: string
+  type: AppMsgType
 }
 
 export default AppMsg
