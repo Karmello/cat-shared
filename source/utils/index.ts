@@ -20,6 +20,7 @@ export { default as IReport } from './interfaces/IReport'
 export { default as IRequestQuery } from './interfaces/IRequestQuery'
 export { default as IStats } from './interfaces/IStats'
 export { default as ICountry } from './interfaces/ICountry'
+export { default as IActivity } from './interfaces/IActivity'
 
 export { default as AppMsg } from './types/AppMsg'
 
