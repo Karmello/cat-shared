@@ -6,6 +6,7 @@ interface IReport {
   _id: ObjectId | string
   questionId: ObjectId | string
   reporterId: ObjectId | string
+  reportedAt: number
   reasons: ReportReason[]
 }
 
