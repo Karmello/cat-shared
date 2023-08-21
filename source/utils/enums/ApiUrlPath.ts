@@ -12,6 +12,7 @@ enum ApiUrlPath {
   AuthenticateUser = '/user/authenticate',
   GetTopUsers = '/users/top',
   GetUser = '/user',
+  GetUserActivity = '/user/activity',
   RecoverPassword = '/user/password/recover',
   RegisterUser = '/user/register',
   UpdatePassword = '/user/password/update',
