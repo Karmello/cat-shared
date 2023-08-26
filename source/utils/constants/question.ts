@@ -1,5 +1,5 @@
 export const READ_QUESTIONS_MAX = 50
-export const READ_TOP_QUESTIONS_MAX = 50
+export const READ_TOP_QUESTIONS_MAX = 25
 export const MIN_NUM_OF_QUESTION_OPTIONS = 2
 export const MAX_NUM_OF_QUESTION_OPTIONS = 10
 export const QUESTION_INPUT_MIN_LENGTH = 15
