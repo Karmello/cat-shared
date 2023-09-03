@@ -10,6 +10,7 @@ enum AppMsgCode {
   PaymentAlreadyMade = 'PAYMENT_ALREADY_MADE',
   CouldNotConfirmPayment = 'COULD_NOT_CONFIRM_PAYMENT',
   NotFullAccount = 'NOT_FULL_ACCOUNT',
+  TokenExpired = 'TOKEN_EXPIRED',
   // user
   NoSuchUser = 'NO_SUCH_USER',
   AuthenticationFailed = 'AUTHENTICATION_FAILED',
