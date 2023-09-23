@@ -8,24 +8,23 @@ interface IQuestion {
   categories: string[]
   text: string
   options: string[]
-  select: {
+  selectableOptions: {
     exact?: number
     range?: {
       min: number
       max: number
     }
   }
-  reanswer: boolean
-  meta?: {
-    isRequestorFollowing?: boolean
-    requestorAnsweredAt?: number
-    submittedTimes?: number
-    answeredStats?: {
-      all: {
-        [key: number]: number
-      }
-      byRequestor: number[]
+  canBeReanswered: boolean
+  // additions
+  isRequestorFollowing?: boolean
+  requestorAnsweredAt?: number
+  submittedTimes?: number
+  answeredStats?: {
+    all: {
+      [key: number]: number
     }
+    byRequestor: number[]
   }
 }
 
