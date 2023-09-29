@@ -1,10 +1,13 @@
 import { ObjectId } from 'mongodb'
 
+import QuestionType from '../enums/QuestionType'
+
 interface IQuestion {
   _id: ObjectId | string
   creatorId: ObjectId | string
   createdAt: number
   terminatedAt?: number
+  type: QuestionType
   categories: string[]
   text: string
   options: string[]
