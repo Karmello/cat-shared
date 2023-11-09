@@ -1,13 +1,24 @@
 import { ObjectId } from 'mongodb'
 
+import QuestionType from '../enums/QuestionType'
+
 interface IQuestion {
   _id: ObjectId | string
   creatorId: ObjectId | string
   createdAt: number
+  terminatedAt?: number
+  type: QuestionType
   categories: string[]
-  title: string
-  answers: string[]
-  rightAnswers: number[]
+  text: string
+  options: string[]
+  selectableOptions: {
+    exact?: number
+    range?: {
+      min: number
+      max: number
+    }
+  }
+  canBeReanswered: boolean
   // additions
   isRequestorFollowing?: boolean
   requestorAnsweredAt?: number
