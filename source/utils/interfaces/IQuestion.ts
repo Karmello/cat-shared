@@ -5,9 +5,9 @@ interface IQuestion {
   creatorId: ObjectId | string
   createdAt: number
   categories: string[]
-  text: string
-  options: string[]
-  correctOptions: number[]
+  title: string
+  answers: string[]
+  rightAnswers: number[]
   // additions
   isRequestorFollowing?: boolean
   requestorAnsweredAt?: number
