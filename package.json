@@ -2,6 +2,9 @@
   "name": "ask-the-world-shared",
   "version": "0.1.0",
   "description": "Stuff shared between FE and API",
+  "engines": {
+    "node": "20.10.0"
+  },
   "scripts": {
     "prettier": "prettier --check source/**/*.{ts,tsx}",
     "lint": "eslint source/**/*.{ts,tsx}",
