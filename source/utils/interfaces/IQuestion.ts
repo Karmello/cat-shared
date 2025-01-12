@@ -17,7 +17,6 @@ interface IQuestion {
       max: number
     }
   }
-  canBeReanswered: boolean
   // additions
   isRequestorFollowing?: boolean
   requestorAnsweredAt?: number

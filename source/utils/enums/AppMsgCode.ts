@@ -24,7 +24,6 @@ enum AppMsgCode {
   QuestionCreated = 'QUESTION_CREATED',
   QuestionFollowed = 'QUESTION_FOLLOWED',
   QuestionUnfollowed = 'QUESTION_UNFOLLOWED',
-  QuestionNotReanswerable = 'QUESTION_NOT_REANSWERABLE',
   QuestionDeleted = 'QUESTION_DELETED',
   QuestionMustHaveBeenDeleted = 'QUESTION_MUST_HAVE_BEEN_DELETED',
   QuestionReported = 'QUESTION_REPORTED',

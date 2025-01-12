@@ -31,7 +31,6 @@ enum ApiUrlPath {
 
   // answer
   CreateAnswer = '/answer/create',
-  UpdateAnswer = '/answer/update',
 
   // follow
   CreateFollow = '/follow/create',
