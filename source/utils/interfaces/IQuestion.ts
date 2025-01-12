@@ -6,7 +6,6 @@ interface IQuestion {
   _id: ObjectId | string
   creatorId: ObjectId | string
   createdAt: number
-  terminatedAt?: number
   type: QuestionType
   categories: string[]
   text: string

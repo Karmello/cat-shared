@@ -5,7 +5,6 @@ enum Filter {
   NotAnswered = 'NOT_ANSWERED',
   Followed = 'FOLLOWED',
   Top = 'TOP',
-  Terminated = 'TERMINATED',
 }
 
 export default Filter

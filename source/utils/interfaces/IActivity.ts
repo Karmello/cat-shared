@@ -5,7 +5,6 @@ interface IActivity {
   text: string
   createdAt?: number
   answeredAt?: number
-  terminatedAt?: number
   reportedAt?: number
 }
 
