@@ -7,7 +7,7 @@
 #### Pull latest changes
 
 ```
-cd src/ext/ask-the-world-shared
+cd src/ext/cat-shared
 ```
 
 ```
