@@ -10,7 +10,8 @@ interface IQuestion {
   categories: string[]
   text: string
   options: string[]
-  // additions
+  correctOptions: number[]
+  // meta
   isRequestorFollowing?: boolean
   requestorAnsweredAt?: number
   submittedTimes?: number
