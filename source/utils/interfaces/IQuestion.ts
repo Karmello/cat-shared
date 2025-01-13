@@ -10,13 +10,6 @@ interface IQuestion {
   categories: string[]
   text: string
   options: string[]
-  selectableOptions: {
-    exact?: number
-    range?: {
-      min: number
-      max: number
-    }
-  }
   // additions
   isRequestorFollowing?: boolean
   requestorAnsweredAt?: number
