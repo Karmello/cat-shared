@@ -7,7 +7,7 @@ interface IQuestion {
   creatorId: ObjectId | string
   createdAt: number
   type: QuestionType
-  categories: string[]
+  category: string
   text: string
   options: string[]
   correctOptions: number[]
