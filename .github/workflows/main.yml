@@ -1,4 +1,4 @@
-name: ask-the-world-shared
+name: Main
 
 on:
   push:
