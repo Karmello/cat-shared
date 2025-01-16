@@ -25,13 +25,12 @@ enum ApiUrlPath {
   GetQuestion = '/question',
   GetQuestionCategories = '/question/categories',
   GetQuestionProposal = '/question/proposal',
-  AcceptQuestionProposal = '/question/proposal/accept',
 
   // questions
   GetQuestions = '/questions',
   GetRandomQuestions = '/questions/random',
   GetProposedQuestions = '/questions/proposed',
-  RejectProposedQuestions = '/questions/proposed/reject',
+  DeleteQuestionProposals = '/questions/proposed/delete',
 
   // answer
   CreateAnswer = '/answer/create',
