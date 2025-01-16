@@ -29,6 +29,7 @@ enum ApiUrlPath {
   // questions
   GetQuestions = '/questions',
   GetRandomQuestions = '/questions/random',
+  GetProposedQuestions = '/questions/proposed',
 
   // answer
   CreateAnswer = '/answer/create',
