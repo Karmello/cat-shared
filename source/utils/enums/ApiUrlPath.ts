@@ -30,7 +30,7 @@ enum ApiUrlPath {
   GetQuestions = '/questions',
   GetRandomQuestions = '/questions/random',
   GetProposedQuestions = '/questions/proposed',
-  DeleteQuestionProposals = '/questions/proposed/delete',
+  DeleteProposedQuestions = '/questions/proposed/delete',
 
   // answer
   CreateAnswer = '/answer/create',
