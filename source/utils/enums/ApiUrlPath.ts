@@ -24,6 +24,7 @@ enum ApiUrlPath {
   DeleteQuestion = '/question/delete',
   GetQuestion = '/question',
   GetQuestionCategories = '/question/categories',
+  GetQuestionProposal = '/question/proposal',
 
   // questions
   GetQuestions = '/questions',
