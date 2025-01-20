@@ -11,6 +11,7 @@ interface IQuestion {
   text: string
   options: string[]
   correctOptions: number[]
+  explanation: string
   // meta
   isRequestorFollowing?: boolean
   requestorAnsweredAt?: number
