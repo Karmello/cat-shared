@@ -6,7 +6,7 @@ interface IRequestQuery {
   filter: Filter
   sort: Sort
   userId?: string
-  categories?: string
+  category?: string
   search?: string
 }
 
