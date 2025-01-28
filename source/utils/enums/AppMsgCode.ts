@@ -34,6 +34,7 @@ enum AppMsgCode {
   SomethingWentWrong = 'SOMETHING_WENT_WRONG',
   IllegalAction = 'ILLEGAL_ACTION',
   CouldNotGetData = 'COULD_NOT_GET_DATA',
+  AlreadyTaken = 'ALREADY_TAKEN',
 }
 
 export default AppMsgCode
